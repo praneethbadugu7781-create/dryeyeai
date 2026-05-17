@@ -1,0 +1,38 @@
+module.exports = [
+  {
+    id: "dr-chen",
+    name: "Dr. Sarah Chen",
+    specialty: "Cornea & Dry Eye Specialist",
+    hospital: "VisionCare Medical Center",
+    rating: 4.9,
+    experience: "12 years",
+    avatar: "SC",
+  },
+  {
+    id: "dr-patel",
+    name: "Dr. Raj Patel",
+    specialty: "Ophthalmology — Ocular Surface",
+    hospital: "Metro Eye Institute",
+    rating: 4.8,
+    experience: "15 years",
+    avatar: "RP",
+  },
+  {
+    id: "dr-kim",
+    name: "Dr. Emily Kim",
+    specialty: "Digital Eye Strain & Dry Eye",
+    hospital: "Silicon Valley Eye Clinic",
+    rating: 4.95,
+    experience: "9 years",
+    avatar: "EK",
+  },
+  {
+    id: "dr-martinez",
+    name: "Dr. Carlos Martinez",
+    specialty: "Comprehensive Ophthalmology",
+    hospital: "HealthFirst Eye Center",
+    rating: 4.85,
+    experience: "18 years",
+    avatar: "CM",
+  },
+];

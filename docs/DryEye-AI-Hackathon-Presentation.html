@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DryEye AI â€” Hackathon Presentation</title>
+  <style>
+    @page { size: A4; margin: 18mm 16mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      color: #0f172a;
+      line-height: 1.55;
+      font-size: 11pt;
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 12mm;
+    }
+    .cover {
+      text-align: center;
+      padding: 60px 20px 80px;
+      background: linear-gradient(135deg, #030712 0%, #0c4a6e 100%);
+      color: white;
+      border-radius: 12px;
+      page-break-after: always;
+    }
+    .cover h1 { font-size: 42pt; margin: 0 0 8px; letter-spacing: -1px; }
+    .cover h2 { font-size: 16pt; font-weight: 400; color: #67e8f9; margin: 0 0 40px; }
+    .cover p { color: #cbd5e1; margin: 8px 0; }
+    .cover .tagline { font-size: 12pt; margin-top: 24px; color: #94a3b8; }
+    h2 {
+      color: #0e7490;
+      font-size: 18pt;
+      border-bottom: 3px solid #22d3ee;
+      padding-bottom: 6px;
+      margin-top: 28px;
+      page-break-after: avoid;
+    }
+    h3 { color: #0369a1; font-size: 13pt; margin-top: 20px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 12px 20px; }
+    li { margin: 4px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 10pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th { background: #ecfeff; color: #0e7490; font-weight: 600; }
+    tr:nth-child(even) { background: #f8fafc; }
+    .highlight {
+      background: #ecfeff;
+      border-left: 4px solid #22d3ee;
+      padding: 12px 16px;
+      margin: 12px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 8.5pt;
+      line-height: 1.4;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+    .page-break { page-break-before: always; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+      color: #64748b;
+      font-size: 10pt;
+    }
+    .badge {
+      display: inline-block;
+      background: #22d3ee;
+      color: #030712;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 9pt;
+      font-weight: 600;
+      margin: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cover">
+    <p class="tagline">HACKATHON PRESENTATION</p>
+    <h1>DryEye AI</h1>
+    <h2>Smart Dry Eye Screening for Early Risk Detection</h2>
+    <p>AI-Powered Self-Screening Â· Lifestyle Analysis Â· Doctor Appointment Portal</p>
+    <p style="margin-top:48px"><strong>Team:</strong> [Your Team Name]</p>
+    <p><strong>Event:</strong> [Hackathon Name] Â· [Date]</p>
+  </div>
+
+  <h2>1. Problem Statement</h2>
+  <h3>The Problem</h3>
+  <p>Dry eye disease affects <strong>hundreds of millions</strong> of people worldwide, yet most users ignore early warning signs until symptoms become severe.</p>
+  <p><strong>Modern risk factors:</strong></p>
+  <ul>
+    <li>Excessive <strong>screen time</strong> (phones, laptops, tablets)</li>
+    <li><strong>Air-conditioned</strong> indoor environments</li>
+    <li><strong>Poor sleep</strong> and low water intake</li>
+    <li>Reduced <strong>blink rate</strong> during digital work</li>
+    <li>Delayed visits to eye care specialists</li>
+  </ul>
+  <div class="highlight">
+    <strong>Gap we address:</strong> No simple, intelligent tool connects daily digital habits to early dry eye risk and clinical follow-up.
+  </div>
+
+  <h2>2. Our Solution</h2>
+  <p><strong>DryEye AI</strong> is a premium healthcare web platform for early dry eye risk detection and care coordination.</p>
+  <h3>Core Capabilities</h3>
+  <ol>
+    <li><strong>AI Risk Screening</strong> â€” 9-question lifestyle &amp; symptom assessment</li>
+    <li><strong>Risk Report</strong> â€” Score, level (Low / Moderate / High), confidence, insights</li>
+    <li><strong>Personalized Guidance</strong> â€” Recommendations &amp; precautions</li>
+    <li><strong>Doctor Booking</strong> â€” Select specialist, date, time, symptoms</li>
+    <li><strong>Doctor Admin Portal</strong> â€” View, confirm, or decline appointments</li>
+    <li><strong>AI Chatbot</strong> â€” Eye health education and guidance</li>
+  </ol>
+  <table>
+    <tr><th>For Patients</th><th>For Doctors</th></tr>
+    <tr><td>2-minute self-screening</td><td>Real-time appointment queue</td></tr>
+    <tr><td>Clear visual risk report</td><td>Per-doctor filtered dashboard</td></tr>
+    <tr><td>Actionable lifestyle tips</td><td>Confirm / decline in one click</td></tr>
+    <tr><td>Easy specialist booking</td><td>MongoDB-backed records</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h2>3. Tech Stack</h2>
+  <div class="two-col">
+    <div>
+      <h3>Frontend</h3>
+      <p>
+        <span class="badge">Next.js 14</span>
+        <span class="badge">React</span>
+        <span class="badge">TypeScript</span>
+        <span class="badge">Tailwind CSS</span>
+        <span class="badge">Framer Motion</span>
+        <span class="badge">GSAP</span>
+        <span class="badge">Lenis</span>
+        <span class="badge">Lucide React</span>
+      </p>
+    </div>
+    <div>
+      <h3>Backend</h3>
+      <p>
+        <span class="badge">Node.js</span>
+        <span class="badge">Express.js</span>
+        <span class="badge">MongoDB Atlas</span>
+        <span class="badge">Mongoose</span>
+        <span class="badge">Firebase Auth</span>
+      </p>
+    </div>
+  </div>
+
+  <h2>4. What We Used</h2>
+  <table>
+    <tr><th>Module</th><th>Description</th></tr>
+    <tr><td>Landing Page</td><td>Animated eye, neural BG, particles, glass UI</td></tr>
+    <tr><td>Screening Form</td><td>9 questions, progress bar, smooth transitions</td></tr>
+    <tr><td>Risk Engine</td><td>Weighted scoring â†’ Low / Moderate / High risk</td></tr>
+    <tr><td>Results Dashboard</td><td>Risk meter, charts, download &amp; share report</td></tr>
+    <tr><td>Appointment Booking</td><td>Doctor selection, date/time, symptoms</td></tr>
+    <tr><td>Doctor Admin</td><td>Login, stats, confirm/decline appointments</td></tr>
+    <tr><td>AI Chatbot</td><td>Floating assistant for eye health Q&amp;A</td></tr>
+  </table>
+
+  <h2>5. How We Solved It</h2>
+  <h3>Intelligent Risk Engine</h3>
+  <p>Weighted scoring across screen time, sleep, burning, redness, contact lenses, AC exposure, blurred vision, water intake, and blink awareness.</p>
+  <h3>Architecture</h3>
+  <pre>User Browser â†’ Next.js (:3000) â†’ Express API (:5000) â†’ MongoDB Atlas
+                                    â†“
+                         Doctor Admin Portal (/admin)</pre>
+  <h3>Workflow</h3>
+  <ol>
+    <li>User completes screening â†’ AI generates risk report</li>
+    <li>User books appointment with ophthalmologist</li>
+    <li>Data saved to MongoDB Atlas</li>
+    <li>Doctor logs in to admin portal</li>
+    <li>Doctor confirms or declines request</li>
+  </ol>
+
+  <div class="page-break"></div>
+
+  <h2>6. Demo Flow (For Judges)</h2>
+  <table>
+    <tr><th>Step</th><th>Action</th></tr>
+    <tr><td>1</td><td>Open homepage â€” animated eye hero</td></tr>
+    <tr><td>2</td><td>Scroll features &amp; how-it-works</td></tr>
+    <tr><td>3</td><td>Complete 9-question screening</td></tr>
+    <tr><td>4</td><td>View risk report with recommendations</td></tr>
+    <tr><td>5</td><td>Book appointment with a doctor</td></tr>
+    <tr><td>6</td><td>Doctor admin â€” login &amp; confirm appointment</td></tr>
+  </table>
+  <p><strong>URLs:</strong> App <code>localhost:3000</code> Â· Admin <code>localhost:3000/admin</code> Â· API <code>localhost:5000</code></p>
+
+  <h2>7. Challenges &amp; Solutions</h2>
+  <table>
+    <tr><th>Challenge</th><th>Solution</th></tr>
+    <tr><td>MongoDB connectivity</td><td>Atlas URI + in-memory fallback</td></tr>
+    <tr><td>Premium UI in limited time</td><td>Glass components + Tailwind system</td></tr>
+    <tr><td>Doctor-specific data</td><td>Admin API filters by doctorId</td></tr>
+    <tr><td>No ML API in hackathon</td><td>Rule-based clinical risk engine</td></tr>
+  </table>
+
+  <h2>8. Future Scope</h2>
+  <ul>
+    <li>Real ML model on clinical datasets</li>
+    <li>User accounts &amp; screening history</li>
+    <li>Email/SMS notifications</li>
+    <li>Telemedicine integration</li>
+    <li>Mobile app (React Native)</li>
+  </ul>
+
+  <h2>9. Disclaimer</h2>
+  <p><strong>DryEye AI is for educational self-screening only.</strong> It does not replace professional medical diagnosis or treatment.</p>
+
+  <div class="footer">
+    <strong>Thank You â€” DryEye AI</strong><br />
+    Protect your vision with intelligent eye health screening.
+  </div>
+
+</body>
+</html>
+
